@@ -1,0 +1,206 @@
+/* ===================== RESET ===================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===================== ASOSIY SOZLAMALAR ===================== */
+body {
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    background: linear-gradient(135deg, #0b1220, #0f1d33);
+    color: #ffffff;
+    min-height: 100vh;
+}
+
+/* ===================== HEADER ===================== */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 30px;
+    background: rgba(0, 0, 0, 0.35);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.logo {
+    width: 55px;
+    height: 55px;
+    background: #c2185b;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 22px;
+}
+
+.header-title {
+    text-align: center;
+}
+
+.header-title h1 {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.header-title p {
+    font-size: 13px;
+    color: #bbbbbb;
+}
+
+/* ===================== HEADER BUTTONLAR ===================== */
+.header-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.header-actions a {
+    text-decoration: none;
+    color: #fff;
+    padding: 8px 14px;
+    border-radius: 8px;
+    font-size: 14px;
+    background: rgba(255,255,255,0.08);
+    transition: 0.3s;
+}
+
+.header-actions a:hover {
+    background: rgba(255,255,255,0.18);
+}
+
+.telegram-btn {
+    background: linear-gradient(90deg, #00aaff, #0066ff);
+    font-weight: bold;
+}
+
+/* ===================== MAIN ===================== */
+main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+/* ===================== KATEGORIYA TUGMALARI ===================== */
+.categories {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+}
+
+.category-btn {
+    padding: 12px 18px;
+    background: rgba(255,255,255,0.06);
+    border-radius: 10px;
+    border: 1px solid rgba(255,255,255,0.1);
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.category-btn:hover,
+.category-btn.active {
+    background: #c2185b;
+}
+
+/* ===================== MAHSULOTLAR GRID ===================== */
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 18px;
+}
+
+/* ===================== MAHSULOT KARTA ===================== */
+.product-card {
+    background: rgba(255,255,255,0.05);
+    border-radius: 14px;
+    padding: 12px;
+    border: 1px solid rgba(255,255,255,0.08);
+    display: flex;
+    flex-direction: column;
+}
+
+.product-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.product-name {
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.product-price {
+    color: #ff5fa2;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.product-card button {
+    margin-top: auto;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    background: #c2185b;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.product-card button:hover {
+    background: #e91e63;
+}
+
+/* ===================== FOOTER ===================== */
+footer {
+    margin-top: 40px;
+    padding: 25px;
+    background: rgba(0,0,0,0.35);
+    border-top: 1px solid rgba(255,255,255,0.08);
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.footer-info,
+.footer-map {
+    flex: 1;
+    min-width: 260px;
+}
+
+.footer-info h4,
+.footer-map h4 {
+    margin-bottom: 10px;
+    font-size: 14px;
+    color: #bbbbbb;
+}
+
+.footer-info p {
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.footer-map iframe {
+    width: 100%;
+    height: 220px;
+    border: none;
+    border-radius: 10px;
+}
+
+/* ===================== RESPONSIVE ===================== */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .header-title {
+        order: 3;
+    }
+}
